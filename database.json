@@ -1,0 +1,41 @@
+{
+  "Bedroom": {
+    "Modern": {
+      "Low": {
+        "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+        "furniture": "Simple bed, open wardrobe",
+        "colors": "White, grey",
+        "lighting": "Warm LED lighting"
+      },
+      "Medium": {
+        "image": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+        "furniture": "Queen bed, wardrobe, bedside tables",
+        "colors": "White, beige",
+        "lighting": "Ceiling lights with lamps"
+      }
+    }
+  },
+
+  "Living Room": {
+    "Modern": {
+      "Low": {
+        "image": "https://images.unsplash.com/photo-1600210492493-0946911123ea",
+        "furniture": "Compact sofa, center table, open shelves",
+        "colors": "White, light grey",
+        "lighting": "Basic ceiling lights"
+      },
+      "Medium": {
+        "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+        "furniture": "Sofa set, coffee table, TV unit",
+        "colors": "Beige, wood tones",
+        "lighting": "False ceiling with spotlights"
+      },
+      "High": {
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "furniture": "Luxury sofa, designer tables, wall panels",
+        "colors": "Neutral shades with accent walls",
+        "lighting": "Cove lighting, chandeliers"
+      }
+    }
+  }
+}
